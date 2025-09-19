@@ -1,0 +1,78 @@
+.list{
+    margin: 0;
+    list-style-type: none;
+   padding: 1.5rem;
+    box-shadow: 5px 5px 10px #888;
+    font-family: Arial, Helvetica, sans-serif sans-serif;
+    border-radius: 4px;
+    margin-top: 1.5rem;
+    background-color: #fcfaf6;
+}
+.list .list-item{
+    
+   
+    border-radius: 4px 4px  0 0;
+    border: 1px solid #ddd;
+    border-bottom: 2px solid #555;
+    width: 100%;
+    background-color: #fff;
+    padding: 10px;
+   ;
+
+}
+.list input{
+    min-width: 50px;
+   width:  9%;
+  
+    border: none;
+     }
+.list .movie-label{
+   
+    user-select: none;
+    width: 33%;
+ 
+
+}
+.list-item button{
+    margin-left: 3px;
+    border: none;
+    width: 33%;
+
+
+}
+.list-item .icon{
+    align-items: center;
+
+    display: flex;
+    width: 15%;
+    min-width: 35px;
+}
+.list-item .fa-video{
+    color: orangered;
+}
+.list-item .fa-trash{
+    color: red;
+}
+
+.favourite{
+    color: orangered;
+}
+.list-item .movie-label{
+    cursor: pointer;
+}
+.list-item .fa-star{
+    width: 33%;
+    margin-left: 3px;
+    display: inline-block;
+    position: relative;
+    transition: all 0.5s;
+    transform: translateX(30px);
+    opacity: 0;
+    color: rgb(250, 250, 20);
+}
+.list-item .my-star{
+    
+    transform: translateX(0px);
+    opacity: 1;
+    
+}
